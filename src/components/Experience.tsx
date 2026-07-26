@@ -3,10 +3,10 @@ import { useState } from "react";
 
 const experiences = [
   {
-    company:     "TraviYo",
-    role:        "Full-time UI Designer",
+    company:     "WSP",
+    role:        "Full-time SOFTWARE DEVELOPMENT ENGINEER(AI)",
     years:       "2024 – 2025",
-    tag:         "traviyoo.ts",
+    tag:         "WSP.ts",
     type:        "Full-time",
     color:       "#00e5ff",
     metrics:     ["30% faster handoff", "25% load time↓", "User retention↑"],
